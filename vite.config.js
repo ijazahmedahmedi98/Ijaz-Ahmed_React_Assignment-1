@@ -1,8 +1,8 @@
-import { defineConfig } from 'vite'
-import react from '@vitejs/plugin-react'
+import { defineConfig } from "vite";
+import react from "@vitejs/plugin-react";
 
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react()],
-  base : "/Ijaz-Ahmed_React_Assignment-1/"
-})
+  base: "/Ijaz-Ahmed_React_Assignment-1/",
+});
